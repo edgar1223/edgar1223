@@ -1,0 +1,62 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300"
+     xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <pattern id="grid" width="30" height="30"
+             patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30"
+            stroke="#30363D" stroke-width="1"/>
+    </pattern>
+
+    <linearGradient id="glow" x1="0" y1="0" x2="1200" y2="300">
+      <stop offset="0%" stop-color="#39FF88" stop-opacity=".13"/>
+      <stop offset="100%" stop-color="#B58CFF" stop-opacity=".10"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="12" fill="#0D1117"/>
+  <rect width="1200" height="300" rx="12" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="12" fill="url(#glow)"/>
+
+  <rect x="35" y="35" width="1130" height="230" rx="8"
+        stroke="#39FF88" stroke-opacity=".5"/>
+
+  <circle cx="85" cy="90" r="5" fill="#39FF88"/>
+  <circle cx="105" cy="90" r="5" fill="#B58CFF"/>
+  <circle cx="125" cy="90" r="5" fill="#F0F6FC" fill-opacity=".5"/>
+
+  <text x="85" y="145" fill="#39FF88"
+        font-family="monospace" font-size="17"
+        letter-spacing="5">
+    SOFTWARE ENGINEERING / DEVELOPMENT
+  </text>
+
+  <text x="82" y="210" fill="#F0F6FC"
+        font-family="monospace" font-size="72"
+        font-weight="bold">
+    EDGAR DEV
+  </text>
+
+  <text x="87" y="240" fill="#8B949E"
+        font-family="monospace" font-size="15"
+        letter-spacing="3">
+    BUILDING SOFTWARE. SOLVING PROBLEMS.
+  </text>
+
+  <g transform="translate(1010 105)">
+    <circle cx="65" cy="45" r="52"
+            stroke="#39FF88" stroke-opacity=".5" stroke-width="2"/>
+    <circle cx="65" cy="45" r="36"
+            stroke="#B58CFF" stroke-opacity=".7" stroke-width="2"/>
+    <circle cx="65" cy="45" r="17"
+            fill="#39FF88" fill-opacity=".8"/>
+    <path d="M65 -20V-7M65 97V110M0 45H13M117 45H130"
+          stroke="#39FF88" stroke-width="2"/>
+  </g>
+
+  <text x="1030" y="225" fill="#8B949E"
+        font-family="monospace" font-size="11">
+    DEV / 001
+  </text>
+
+</svg>
