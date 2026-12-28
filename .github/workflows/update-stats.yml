@@ -1,6 +1,6 @@
 name: Update GitHub Profile Stats
 
-on:
+"on":
   schedule:
     - cron: "0 3 * * *"
 
