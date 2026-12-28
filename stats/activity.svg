@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="190"
+     viewBox="0 0 900 190">
+
+  <rect width="900" height="190"
+        rx="12"
+        fill="#0B0F14"
+        stroke="#26323B"/>
+
+  <text x="28" y="38"
+        fill="#39FF88"
+        font-family="monospace"
+        font-size="16">
+    PUBLIC ACTIVITY MONITOR
+  </text>
+
+  <text x="28" y="68"
+        fill="#AAB7C4"
+        font-family="monospace"
+        font-size="12">
+    Activity chart will be updated automatically.
+  </text>
+
+  <path d="M28 145H872"
+        stroke="#26323B"/>
+
+  <g fill="#B58CFF" opacity=".7">
+    <rect x="45" y="125" width="24" height="20" rx="3"/>
+    <rect x="101" y="125" width="24" height="20" rx="3"/>
+    <rect x="157" y="125" width="24" height="20" rx="3"/>
+    <rect x="213" y="125" width="24" height="20" rx="3"/>
+    <rect x="269" y="125" width="24" height="20" rx="3"/>
+    <rect x="325" y="125" width="24" height="20" rx="3"/>
+    <rect x="381" y="125" width="24" height="20" rx="3"/>
+    <rect x="437" y="125" width="24" height="20" rx="3"/>
+    <rect x="493" y="125" width="24" height="20" rx="3"/>
+    <rect x="549" y="125" width="24" height="20" rx="3"/>
+    <rect x="605" y="125" width="24" height="20" rx="3"/>
+    <rect x="661" y="125" width="24" height="20" rx="3"/>
+    <rect x="717" y="125" width="24" height="20" rx="3"/>
+    <rect x="773" y="125" width="24" height="20" rx="3"/>
+  </g>
+
+  <text x="28" y="174"
+        fill="#647382"
+        font-family="monospace"
+        font-size="10">
+    LAST 14 DAYS / PUBLIC EVENTS ONLY
+  </text>
+
+</svg>
