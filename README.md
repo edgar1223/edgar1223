@@ -106,17 +106,20 @@ para explorar estados del problema Puzzle 8.
 
 **Tecnologías:** Java.
 
-## 05. ESTADÍSTICAS DE GITHUB
+## 05. GITHUB STATISTICS
 
-<p align="center">
-  <img height="165"
-       src="./profile/stats.svg"
-       alt="GitHub Statistics">
-
-  <img height="165"
-       src="./profile/top-langs.svg"
-       alt="Most Used Languages">
-</p>
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <img src="./profile/stats.svg" alt="GitHub Statistics" width="100%">
+      </td>
+      <td align="center" width="50%">
+        <img src="./profile/top-langs.svg" alt="Most Used Languages" width="100%">
+      </td>
+    </tr>
+  </table>
+</div> 
 
 ## 06. APRENDIZAJE ACTUAL
 
