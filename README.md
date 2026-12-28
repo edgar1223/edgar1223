@@ -110,9 +110,12 @@ para explorar estados del problema Puzzle 8.
 
 <p align="center">
   <img height="165"
-  src="https://github-readme-stats.vercel.app/api?username=edgar1223&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39FF88&icon_color=B58CFF&text_color=F0F6FC">
+       src="./profile/stats.svg"
+       alt="GitHub Statistics">
+
   <img height="165"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=edgar1223&layout=compact&hide_border=true&bg_color=0D1117&title_color=39FF88&text_color=F0F6FC">
+       src="./profile/top-langs.svg"
+       alt="Most Used Languages">
 </p>
 
 ## 06. APRENDIZAJE ACTUAL
